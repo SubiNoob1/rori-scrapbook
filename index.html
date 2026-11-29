@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A funny little digital scrapbook for Rori.">
+  <title>A Little Something for Rori</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- POLAROID BACKGROUND FRAMES -->
+  <!-- To add a photo: save it in assets/ and change the src below. Edit the caption text too. -->
+  <div class="polaroid-scatter" aria-hidden="true">
+    <figure class="polaroid polaroid-1">
+      <div class="polaroid-photo">
+        <span class="polaroid-empty">your photo<br>here ♡</span>
+        <img src="assets/polaroid-1.jpg" alt="" onerror="this.remove()">
+      </div>
+      <figcaption></figcaption>
+    </figure>
+    <figure class="polaroid polaroid-2">
+      <div class="polaroid-photo">
+        <span class="polaroid-empty">your photo<br>here ♡</span>
+        <img src="assets/polaroid-2.jpg" alt="" onerror="this.remove()">
+      </div>
+      <figcaption></figcaption>
+    </figure>
+    <figure class="polaroid polaroid-3">
+      <div class="polaroid-photo">
+        <span class="polaroid-empty">your photo<br>here ♡</span>
+        <img src="assets/polaroid-3.jpg" alt="" onerror="this.remove()">
+      </div>
+      <figcaption></figcaption>
+    </figure>
+    <figure class="polaroid polaroid-4">
+      <div class="polaroid-photo">
+        <span class="polaroid-empty">your photo<br>here ♡</span>
+        <img src="assets/polaroid-4.jpg" alt="" onerror="this.remove()">
+      </div>
+      <figcaption></figcaption>
+    </figure>
+    <figure class="polaroid polaroid-5">
+      <div class="polaroid-photo">
+        <span class="polaroid-empty">your photo<br>here ♡</span>
+        <img src="assets/polaroid-5.jpg" alt="" onerror="this.remove()">
+      </div>
+      <figcaption></figcaption>
+    </figure>
+    <figure class="polaroid polaroid-6">
+      <div class="polaroid-photo">
+        <span class="polaroid-empty">your photo<br>here ♡</span>
+        <img src="assets/polaroid-6.jpg" alt="" onerror="this.remove()">
+      </div>
+      <figcaption></figcaption>
+    </figure>
+    <figure class="polaroid polaroid-7">
+      <div class="polaroid-photo">
+        <span class="polaroid-empty">your photo<br>here ♡</span>
+        <img src="assets/polaroid-7.jpg" alt="" onerror="this.remove()">
+      </div>
+      <figcaption></figcaption>
+    </figure>
+    <figure class="polaroid polaroid-8">
+      <div class="polaroid-photo">
+        <span class="polaroid-empty">your photo<br>here ♡</span>
+        <img src="assets/polaroid-8.jpg" alt="" onerror="this.remove()">
+      </div>
+      <figcaption></figcaption>
+    </figure>
+    <figure class="polaroid polaroid-9">
+      <div class="polaroid-photo">
+        <span class="polaroid-empty">your photo<br>here ♡</span>
+        <img src="assets/polaroid-9.jpg" alt="" onerror="this.remove()">
+      </div>
+      <figcaption></figcaption>
+    </figure>
+    <figure class="polaroid polaroid-10">
+      <div class="polaroid-photo">
+        <span class="polaroid-empty">your photo<br>here ♡</span>
+        <img src="assets/polaroid-10.jpg" alt="" onerror="this.remove()">
+      </div>
+      <figcaption></figcaption>
+    </figure>
+    <figure class="polaroid polaroid-11">
+      <div class="polaroid-photo">
+        <span class="polaroid-empty">your photo<br>here ♡</span>
+        <img src="assets/polaroid-11.jpg" alt="" onerror="this.remove()">
+      </div>
+      <figcaption></figcaption>
+    </figure>
+    <figure class="polaroid polaroid-12">
+      <div class="polaroid-photo">
+        <span class="polaroid-empty">your photo<br>here ♡</span>
+        <img src="assets/polaroid-12.jpg" alt="" onerror="this.remove()">
+      </div>
+      <figcaption></figcaption>
+    </figure>
+  </div>
+
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#home">for my baby <span>♡</span></a>
+      <button class="music-button" id="musicButton" type="button" aria-pressed="false">
+        <span class="music-dot"></span><span id="musicLabel">Play song</span>
+      </button>
+      <audio id="backgroundMusic" loop>
+        <source src="assets/our-song.mp3" type="audio/mpeg">
+      </audio>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <p class="eyebrow">hi baby hehe
+        </p>
+        <h1>For <span>Rori</span>,<br>Happy 20th Birthday!!</h1>
+        <p class="hero-copy">A scrapbook filled with memories, little moments, and pieces of you. A small way to celebrate your birthday and remind you how grateful I am to have you in my life. You deserve all the happiness in the world, Rori. ♡</p>
+        <button class="primary-button" id="openLetter" type="button">paki pindot ako bossing <span>↗</span></button>
+        <div class="hero-note">i love u ♡ <span>♡</span></div>
+        <div class="floating-heart heart-one">♡</div>
+        <div class="floating-heart heart-two">♡</div>
+      </section>
+
+      <section class="envelope-section" id="letter">
+        <div class="section-heading">
+          <p class="eyebrow">01 / A NOTE FOR YOU</p>
+          <h2>A  letter.</h2>
+          <p>Tap the envelope.</p>
+        </div>
+        <button class="envelope-wrap" id="envelope" type="button" aria-label="Open the envelope">
+          <span class="envelope-back"></span>
+          <span class="letter-paper">
+            <span class="letter-to">dear rori,</span>
+            <span class="letter-preview">i made you a thing.<br>kunwari nagulat ikaw.</span>
+            <span class="letter-sign">♡</span>
+          </span>
+          <span class="envelope-front"></span>
+          <span class="envelope-flap"></span>
+          <span class="envelope-hint">pindot para mag bukas nga ni</span>
+        </button>
+        <article class="full-letter" id="fullLetter" hidden>
+          <p class="eyebrow">Happy Birthday!</p>
+          <h3>Dear Rori,</h3>
+          <p>
+            I hope you know how grateful I am that life allowed me to meet you. Having you in my life is something I will never take for granted. I'm thankful for all the laughs, conversations, random moments, and everything in between. Please never think that you have to figure everything out on your own or that your struggles are something you should hide. You don't always have to be strong around me. You can have bad days, you can be vulnerable, and you can tell me when things aren't okay. You don't have to be at your best po to deserve love, patience, and understanding.
+          </p>
+          <p>
+            I'm proud of you, not just for the things you've accomplished, but also for all the little battles you've overcome that other people might not even know about. I hope you give yourself more credit for how far you've come. I hope you continue chasing the things that make you happy and never feel like you have to rush your journey just because everyone else seems to have theirs figured out.
+
+          </p>
+          <p>
+            And lastly, since it's your special day, I hope this new chapter brings you so much happiness, peace, growth, and countless reasons to smile, more opportunities to grow, and more moments that make you realize how beautiful life can be. I hope you achieve everything you've been quietly wishing for, and I hope you never lose the little things that make you who you are.
+
+          </p>
+          <p>
+             Happy birthday, baby. Thank you for existing, thank you for being you, and thank you for letting me be part of your life. If there's one thing I hope you never forget, it's that I'm genuinely happy that you're here. Here's to more memories, more laughter, more adventures, and more birthdays that I get to celebrate with you. I appreciate you more than words can explain. ♡
+         </p>
+          <p class="letter-ending">With much love and care. <span>♡</span></p>
+          <p class="edit-hint">i love u <code>- jemjem</code>.</p>
+        </article>
+      </section>
+
+      <section class="gallery-section" id="memories">
+        <div class="section-heading">
+          <p class="eyebrow">02 / THE CAMERA ROLL INCIDENT</p>
+          <h2>The memory museum.</h2>
+          <p>Sweet memories, silly screenshots, and photographic evidence.</p>
+        </div>
+        <div class="gallery-toolbar">
+          <div class="filter-buttons" role="group" aria-label="Filter gallery">
+            <button class="filter-button active" data-filter="all" type="button">Everything <span id="allCount">0</span></button>
+            <button class="filter-button" data-filter="photo" type="button">Photos <span id="photoCount">0</span></button>
+            <button class="filter-button" data-filter="video" type="button">Videos <span id="videoCount">0</span></button>
+          </div>
+          <p class="gallery-count" id="galleryCount" aria-live="polite"></p>
+        </div>
+        <div class="photo-grid" id="mediaGrid"></div>
+        <p class="gallery-note">A gallery of how grateful I am to have you. ♡</p>
+        <p class="gallery-tip">The gallery supports 50+ items. Add your own files to <code>assets/</code>, then list them in <code>script.js</code>. Videos can be MP4 or WEBM.</p>
+      </section>
+
+      <section class="surprise-section">
+        <p class="eyebrow">03 / CLASSIFIED INFORMATION</p>
+        <h2>One last little thing...</h2>
+        <p>There's a tiny message hidden here. Top secret. Probably.</p>
+        <button class="surprise-button" id="surpriseButton" type="button">Reveal classified message <span>＋</span></button>
+        <p class="secret-message" id="secretMessage" hidden>
+          Official report: Rori is very appreciated. Further research confirms
+          that being around you makes life more fun. Case closed. ♡
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>made with <span>♡</span>, questionable humor, and HTML</p>
+      <a href="#home">back to the beginning ↑</a>
+    </footer>
+  </div>
+  <div class="heart-layer" id="heartLayer" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
